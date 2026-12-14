@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function getData() {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    resolve("Data mil gya")
+                }, 500)
+            })
+        }
+
+        // function showData(){
+        //     getData().then((result)=>{
+        //         console.log(result);
+        //     }).catch((error)=>{
+        //         console.log(error);
+        //     })
+        // }
+
+        async function showData() {
+            try {
+                let result = await getData()
+                console.log(result);
+            } catch (error) {
+                console.log(error);
+
+            }
+        }
+
+        showData()
+    </script>
+</body>
+
+</html>
