@@ -1,0 +1,1 @@
+This is demo dat from nodejs fs module

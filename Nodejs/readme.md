@@ -34,9 +34,17 @@ NodeJS:-
     What is Nodejs & why use ?
         NodeJS ek run time enviroment, jo JS code browser ke bahar kishi machine pe execute karne me help karta hai 
     Export & import
+        commonJs 
+            require :-  call page in another page
+            module.exports :- send the functions
+        Module JS
+            import & export
     Modules
         built In Modules
             FS,HTTP,OS
+            fs:- 
+                fs.writeFileSync('fileNameWithExt','data')
+                fs.writeFile('fileNameWithExt','data','callbackFun')
         Custom Modules
             the modules what we create.
         External Modules
